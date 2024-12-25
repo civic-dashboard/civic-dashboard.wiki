@@ -6,7 +6,16 @@
 
 Before proceeding, ensure you have the following software installed on your device:
 
-- Kubernetes environment (default and most easy to use would be [minikube](https://minikube.sigs.k8s.io/docs/)
-- Helm
-- Poetry (Python package manager. Not strictly necessary but highly recommended)
+#### Necessary
+
+- Kubernetes environment (default and most easy to use would be [minikube](https://minikube.sigs.k8s.io/docs/))
+- [Helm](https://helm.sh/)
+- [Python](
+
+#### Highly Recommended
+While you will not necessarily need these tools, they will be used throughout the tutorial.
+- Poetry
+- k9s
+- 
+
 

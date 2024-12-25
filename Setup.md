@@ -27,7 +27,14 @@ gh repo clone civic-dashboard/civic-dashboard
 ### Install Poetry packages
 Inside of the project directory, run the following command:
 ```
-
+poetry install
+```
+### Run deployment script
+In the same directory, run the following command:
+```
+python civic-dashboard/scripts/deploy_local.py
+```
+### Validate
 
 
 

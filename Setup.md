@@ -1,7 +1,7 @@
 # Setting up `civic-dashboard`
 
 - [Prerequisites](Setup#Prerequisites)
- - [Installations](Prerequisites#Installations)
+ - [Installations](Setup#Installations)
 
 ## Prerequisites
 

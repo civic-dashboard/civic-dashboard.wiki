@@ -1,8 +1,7 @@
 # Setting up `civic-dashboard`
+I think it would be cool to have any web application we may have in the future live as microservices. You can see the entire system locally on your machine and play around with it and test it.
 
 ## Prerequisites
-
-### Installations
 
 Before proceeding, ensure you have the following software installed on your device:
 
@@ -17,6 +16,11 @@ While you will not necessarily need these tools, they will be used throughout th
 - [Poetry](https://python-poetry.org/)
 - [k9s](https://k9scli.io/) 
 - [GitHub CLI](https://cli.github.com/)
+
+## Deployment
+
+### Clone github repo
+```
 
 
 

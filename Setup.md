@@ -35,6 +35,14 @@ In the same directory, run the following command:
 python civic-dashboard/scripts/deploy_local.py
 ```
 ### Validate
+Ensure you see a line like this at the end of your terminal:
+```
+2024-12-24 23:38:50,312 - INFO - Helm deployment script completed successfully.
+```
+And when we go to check k9s, we see this:
+![image](https://github.com/user-attachments/assets/8c657ccd-4322-4c24-8187-f0fd83aed6c2)
+
+
 
 
 

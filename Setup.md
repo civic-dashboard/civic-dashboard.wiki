@@ -20,7 +20,14 @@ While you will not necessarily need these tools, they will be used throughout th
 ## Deployment
 
 ### Clone github repo
+using [GitHub CLI](https://cli.github.com/) run:
 ```
+gh repo clone civic-dashboard/civic-dashboard
+
+### Install Poetry packages
+Inside of the project directory, run the following command:
+```
+
 
 
 

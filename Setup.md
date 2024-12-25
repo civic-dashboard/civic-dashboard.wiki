@@ -1,1 +1,1 @@
-Lorem ipsum
+# Setting up `civic-dashboard`

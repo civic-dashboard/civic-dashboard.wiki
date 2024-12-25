@@ -25,12 +25,17 @@ using [GitHub CLI](https://cli.github.com/) run:
 gh repo clone civic-dashboard/civic-dashboard
 ```
 ### Install Poetry packages
-Inside of the project directory, run the following command:
+In the project directory, run the following command:
 ```
 poetry install
 ```
+### Start minikube
+You won't believe this:
+```
+minikube start
+```
 ### Run deployment script
-In the same directory, run the following command:
+In the project directory, run the following command:
 ```
 python civic-dashboard/scripts/deploy_local.py
 ```
@@ -41,6 +46,7 @@ Ensure you see a line like this at the end of your terminal:
 ```
 And when we go to check k9s, we see this:
 ![image](https://github.com/user-attachments/assets/8c657ccd-4322-4c24-8187-f0fd83aed6c2)
+Notice that the state of all of the pods in the namespace `civic-dashboard` have the status "Running"? This indicates that the application is healthy. If you get to any of the red states, please refer to the [Troubleshooting](Troubleshooting) guide.
 
 
 

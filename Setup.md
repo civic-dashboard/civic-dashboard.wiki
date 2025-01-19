@@ -6,8 +6,8 @@ I think it would be cool to have any web application we may have in the future l
 Before proceeding, ensure you have the following software installed on your device:
 
 #### Necessary
-
-- Kubernetes environment (default and most easy to use would be [minikube](https://minikube.sigs.k8s.io/docs/))
+- [Docker Engine](https://docs.docker.com/engine/install/) (you can try to use other contrainer runtimes, but outcomes are underfined as of yet)
+- Kubernetes environment (we use the default and most easy to use which would be [minikube](https://minikube.sigs.k8s.io/docs/). Other ones are currently untested)
 - [Helm](https://helm.sh/)
 - [Python](https://www.python.org/)
 
@@ -16,9 +16,15 @@ While you will not necessarily need these tools, they will be used throughout th
 - [Poetry](https://python-poetry.org/)
 - [k9s](https://k9scli.io/) 
 - [GitHub CLI](https://cli.github.com/)
+- Hardware: At least 8GB RAM (less may be used, but Elastic is very RAM hungry so outcomes are poorly documented)
 
 ## Deployment
 
+### Start minikube
+Run the following command:
+```
+minikube start --memory=8G --container-runetime=docker
+```
 ### Clone github repo
 using [GitHub CLI](https://cli.github.com/) run:
 ```
@@ -29,12 +35,8 @@ In the project directory, run the following command:
 ```
 poetry install
 ```
-### Start minikube
-You won't believe this:
-```
-minikube start
-```
 ### Run deployment script
+Firstly, ensure that your Poetry virtual environment is sourced wherever you're going to be running this script from.
 In the project directory, run the following command:
 ```
 python civic-dashboard/scripts/deploy_local.py

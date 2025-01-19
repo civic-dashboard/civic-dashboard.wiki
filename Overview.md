@@ -1,5 +1,5 @@
 # Overview
-![Diagram](assets/civic-dashboard.png)
+![Diagram](assets/civic-dashboard.svg)
 
 ## Project Contents
 ### Services

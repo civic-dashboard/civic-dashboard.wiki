@@ -23,7 +23,7 @@ While you will not necessarily need these tools, they will be used throughout th
 ### Start minikube
 Run the following command:
 ```
-minikube start --memory=8G --container-runetime=docker
+minikube start --memory=8G --container-runtime=docker
 ```
 ### Clone github repo
 using [GitHub CLI](https://cli.github.com/) run:

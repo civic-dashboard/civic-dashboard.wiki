@@ -25,6 +25,10 @@ Run the following command:
 ```
 minikube start --memory=8G --container-runtime=docker
 ```
+
+If you choose to install Docker through Docker Desktop, make sure to have at least 8GB of RAM allocated to Docker, which you can adjust in the [settings](https://docs.docker.com/desktop/settings-and-maintenance/settings/). This is to avoid this error: `Exiting due to MK_USAGE: Docker Desktop has only 7837MB memory but you specified 8192MB`
+
+
 ### Clone github repo
 using [GitHub CLI](https://cli.github.com/) run:
 ```

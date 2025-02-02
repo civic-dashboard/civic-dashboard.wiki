@@ -54,6 +54,15 @@ And when we go to check k9s, we see this:
 ![image](https://github.com/user-attachments/assets/8c657ccd-4322-4c24-8187-f0fd83aed6c2)
 Notice that the state of all of the pods in the namespace `civic-dashboard` have the status "Running"? This indicates that the application is healthy. If you get to any of the red states, please refer to the [Troubleshooting](Troubleshooting) guide.
 
+Additionally you can also run the following command to ensure that the service are passing baseline:
+
+```
+helm test civic-dashboard --namespace civic-dashboard
+```
+
+## Use
+The repo currently contains a bunch of services that you can use to observe and handle the data. They are currently all tucked inside the cluster so using them will require exposing ports.
+
 
 
 
